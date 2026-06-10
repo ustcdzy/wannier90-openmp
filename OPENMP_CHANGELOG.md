@@ -1,6 +1,6 @@
 # OpenMP Fork Changelog
 
-## openmp-3.1.0
+## openmp-support
 
 Base:
 

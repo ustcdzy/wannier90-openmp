@@ -7,7 +7,7 @@ This repository is a development fork of the official Wannier90 project.
 The OpenMP work is developed on:
 
 ```text
-openmp-3.1.0
+openmp-support
 ```
 
 This branch starts from:
@@ -36,7 +36,7 @@ path and numerical behavior.
 ## Development Policy
 
 - Keep the upstream base explicit: `v3.1.0 + PR #373`.
-- Keep OpenMP work on `openmp-3.1.0`.
+- Keep OpenMP work on `openmp-support`.
 - Preserve the current MPI behavior unless a change is explicitly documented.
 - Add OpenMP incrementally, one routine or loop family at a time.
 - Avoid OpenMP regions around MPI collectives and file I/O.
@@ -55,4 +55,4 @@ GitHub forks contain the full upstream repository history. The OpenMP project,
 however, is intentionally based on the `v3.1.0` tag rather than the current
 upstream `develop` branch.
 
-Important upstream fixes may be cherry-picked onto `openmp-3.1.0` when needed.
+Important upstream fixes may be cherry-picked onto `openmp-support` when needed.

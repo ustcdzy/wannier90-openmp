@@ -4,7 +4,7 @@ Wannier90 OpenMP Fork
 
 This repository is a development fork of the official Wannier90 project.
 
-The OpenMP development branch is ``openmp-3.1.0``. Its upstream base is the
+The OpenMP development branch is ``openmp-support``. Its upstream base is the
 official ``wannier-developers/wannier90`` tag ``v3.1.0`` plus the official
 Wannier90 PR #373 backport.
 
