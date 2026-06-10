@@ -1,3 +1,19 @@
+=====================
+Wannier90 OpenMP Fork
+=====================
+
+This repository is a development fork of the official Wannier90 project.
+
+The OpenMP development branch is ``openmp-3.1.0``. Its upstream base is the
+official ``wannier-developers/wannier90`` tag ``v3.1.0`` plus the official
+Wannier90 PR #373 backport.
+
+Project goal: develop MPI+OpenMP support for memory-bound Wannier90 workloads,
+while keeping the 3.1.0 baseline and upstream provenance explicit.
+
+See ``OPENMP_FORK.md`` for project-specific notes. The original Wannier90 README
+continues below.
+
 =========
 Wannier90
 =========
@@ -175,4 +191,3 @@ Wannier90 is based on the [Wannier Fortran 77 code](http://www.wannier.org/histo
 * Nicola Marzari (EPFL, CH)
 * Ivo Souza (Universidad del Pais Vasco, ES)
 * David Vanderbilt (Rutgers University, US)
-
